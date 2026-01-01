@@ -1,0 +1,98 @@
+@import "react-toastify/dist/ReactToastify.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+/* Toast Customization */
+.Toastify__toast-container {
+  @apply !z-[9999];
+}
+
+.Toastify__toast {
+  @apply !rounded-lg !shadow-lg !min-h-[64px] !max-w-sm;
+}
+
+.Toastify__toast--success {
+  @apply !bg-white !text-gray-900;
+}
+
+.Toastify__toast--error {
+  @apply !bg-white !text-gray-900;
+}
+
+.Toastify__toast--info {
+  @apply !bg-white !text-gray-900;
+}
+
+.Toastify__progress-bar--success {
+  @apply !bg-green-500;
+}
+
+.Toastify__progress-bar--error {
+  @apply !bg-red-500;
+}
+
+.Toastify__progress-bar--info {
+  @apply !bg-blue-500;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+/* Task Completion Animation */
+@keyframes taskComplete {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.task-complete-animation {
+  animation: taskComplete 0.3s ease-out;
+}
+
+/* Confetti Animation */
+@keyframes confetti {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.confetti {
+  animation: confetti 1s ease-out forwards;
+}

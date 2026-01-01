@@ -1,0 +1,98 @@
+[
+  {
+    "Id": 1,
+    "title": "Review Q4 marketing strategy",
+    "description": "Prepare presentation slides and review budget allocation with team",
+    "category": "work",
+    "priority": "high",
+    "dueDate": "2024-01-15",
+    "completed": false,
+    "completedAt": null,
+    "createdAt": "2024-01-10T09:00:00.000Z",
+    "order": 0
+  },
+  {
+    "Id": 2,
+    "title": "Buy groceries for the week",
+    "description": "Milk, eggs, bread, vegetables, chicken, pasta",
+    "category": "shopping",
+    "priority": "medium",
+    "dueDate": "2024-01-13",
+    "completed": false,
+    "completedAt": null,
+    "createdAt": "2024-01-10T10:30:00.000Z",
+    "order": 1
+  },
+  {
+    "Id": 3,
+    "title": "Schedule dentist appointment",
+    "description": "Call dental office to book cleaning appointment",
+    "category": "personal",
+    "priority": "medium",
+    "dueDate": "2024-01-16",
+    "completed": false,
+    "completedAt": null,
+    "createdAt": "2024-01-10T11:00:00.000Z",
+    "order": 2
+  },
+  {
+    "Id": 4,
+    "title": "Complete project documentation",
+    "description": "Write API documentation and user guide for new feature",
+    "category": "work",
+    "priority": "high",
+    "dueDate": "2024-01-14",
+    "completed": false,
+    "completedAt": null,
+    "createdAt": "2024-01-10T14:00:00.000Z",
+    "order": 3
+  },
+  {
+    "Id": 5,
+    "title": "Morning workout routine",
+    "description": "30 minutes cardio and strength training",
+    "category": "personal",
+    "priority": "low",
+    "dueDate": "2024-01-13",
+    "completed": true,
+    "completedAt": "2024-01-12T07:00:00.000Z",
+    "createdAt": "2024-01-09T20:00:00.000Z",
+    "order": 4
+  },
+  {
+    "Id": 6,
+    "title": "Order new office supplies",
+    "description": "Notebooks, pens, sticky notes, printer paper",
+    "category": "shopping",
+    "priority": "low",
+    "dueDate": "2024-01-18",
+    "completed": false,
+    "completedAt": null,
+    "createdAt": "2024-01-11T09:30:00.000Z",
+    "order": 5
+  },
+  {
+    "Id": 7,
+    "title": "Team standup meeting",
+    "description": "Daily sync with development team at 10am",
+    "category": "work",
+    "priority": "medium",
+    "dueDate": "2024-01-13",
+    "completed": true,
+    "completedAt": "2024-01-13T10:00:00.000Z",
+    "createdAt": "2024-01-13T09:00:00.000Z",
+    "order": 6
+  },
+  {
+    "Id": 8,
+    "title": "Read 30 pages of current book",
+    "description": "Continue reading 'Atomic Habits'",
+    "category": "personal",
+    "priority": "low",
+    "dueDate": null,
+    "completed": false,
+    "completedAt": null,
+    "createdAt": "2024-01-12T19:00:00.000Z",
+    "order": 7
+  }
+]

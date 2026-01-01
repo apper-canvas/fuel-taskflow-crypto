@@ -1,0 +1,30 @@
+[
+  {
+    "Id": 1,
+    "name": "Work",
+    "color": "#4F46E5",
+    "icon": "Briefcase",
+    "order": 0
+  },
+  {
+    "Id": 2,
+    "name": "Personal",
+    "color": "#7C3AED",
+    "icon": "User",
+    "order": 1
+  },
+  {
+    "Id": 3,
+    "name": "Shopping",
+    "color": "#EC4899",
+    "icon": "ShoppingCart",
+    "order": 2
+  },
+  {
+    "Id": 4,
+    "name": "Health",
+    "color": "#10B981",
+    "icon": "Heart",
+    "order": 3
+  }
+]
